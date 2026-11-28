@@ -1,14 +1,22 @@
+# Python environment
 .venv/
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Testing
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Raw and generated datasets
+data/raw/
+data/processed/
+
+# Large model artifacts
+models/*.joblib
+
+# Environment variables
 .env
-
-data/raw/*
-data/processed/*
-models/*.pt
-models/*.onnx
-
-outputs/
-runs/
